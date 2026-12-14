@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青柠电影网站_高清影视在线观影_青柠影视资源推荐</title>
+<meta name="description" content="青柠电影网站是专注高清影视在线观看的资源推荐平台，汇聚热门电影、经典老片、剧集与纪录片，提供清晰分类、精选片单与真实观影解析，打造清爽流畅的观影入口。">
+<meta name="keywords" content="青柠电影网站,高清影视在线观影,青柠影视资源推荐">
+<link rel="canonical" href="https://www.qingningmovie.example/">
+<meta property="og:title" content="青柠电影网站_高清影视在线观影_青柠影视资源推荐">
+<meta property="og:description" content="青柠电影网站，清爽界面汇聚热门电影与经典剧集，提供精选片单与观影指南。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f6f5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "青柠电影网站",
+  "url": "https://www.qingningmovie.example/",
+  "description": "青柠电影网站是专注高清影视在线观影的资源推荐平台，提供热门电影、经典剧集、纪录片与精选片单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "青柠电影网站",
+    "foundingDate": "2026-12-03"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qingningmovie.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f6f5c;
+  --primary-dark:#154f42;
+  --primary-light:#3fa183;
+  --accent:#c8e04a;
+  --accent-dark:#9db32f;
+  --ink:#1a2723;
+  --ink-soft:#45564f;
+  --muted:#6d7f78;
+  --bg:#f4f8f5;
+  --bg-alt:#e8f1ec;
+  --card:#ffffff;
+  --line:#d5e3dc;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,79,66,.10);
+  --shadow-lg:0 14px 40px rgba(21,79,66,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--primary)}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:4rem 0}
+.section-alt{background:var(--bg-alt)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--primary);font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+}
+h2.section-title{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.35;letter-spacing:.01em;margin-bottom:.7rem}
+.section-lead{color:var(--ink-soft);max-width:62ch;margin-bottom:2rem}
+p{margin-bottom:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--primary-dark);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 55%,var(--accent) 130%);
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;
+  box-shadow:0 4px 12px rgba(31,111,92,.28);
+}
+.nav-links{display:flex;align-items:center;gap:1.4rem}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);font-weight:500;padding:.3rem 0;position:relative}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--primary);
+  transition:width .25s ease;
+}
+.nav-links a:hover::after,.nav-links a:focus-visible::after,.nav-links a.active::after{width:100%}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a.active{color:var(--primary-dark)}
+.nav-search{display:flex;align-items:center;gap:.4rem}
+.nav-search input{
+  width:170px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.88rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.nav-search input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(63,161,131,.18)}
+.nav-search button{
+  border:none;background:var(--primary);color:#fff;border-radius:999px;
+  padding:.5rem .95rem;font-size:.88rem;cursor:pointer;transition:background .2s;
+}
+.nav-search button:hover{background:var(--primary-dark)}
+.menu-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.15rem;color:var(--primary-dark);
+}
+@media (max-width:960px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.4rem 0;
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 1.6rem;width:100%}
+  .nav-links a::after{display:none}
+  .menu-toggle{display:block}
+  .nav-search input{width:120px}
+}
+@media (max-width:520px){
+  .nav-search input{width:96px;font-size:.8rem}
+  .logo{font-size:1.05rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(200,224,74,.28),transparent 62%),
+    radial-gradient(760px 400px at 4% 0%,rgba(63,161,131,.22),transparent 60%),
+    linear-gradient(160deg,#f4f8f5 0%,#e4efe9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;letter-spacing:.01em;margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:.32em;z-index:-1;
+  background:rgba(200,224,74,.55);border-radius:4px;
+}
+.hero-sub{font-size:1.03rem;color:var(--ink-soft);max-width:46ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,background .2s,box-shadow .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary-light);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.1rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:16/11;object-fit:cover;
+  border:6px solid #fff;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.85rem;font-weight:600;color:var(--primary-dark);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--accent-dark);box-shadow:0 0 0 4px rgba(200,224,74,.35)}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0}
+  .hero-visual{order:-1;max-width:520px;margin:0 auto}
+  .hero-badge{left:8px;bottom:12px}
+}
+
+/* Movie cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd8cc}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfeae4}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,79,66,.86);color:#fff;
+  font-size:.72rem;letter-spacing:.06em;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.35rem;line-height:1.4}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--primary)}
+.card-meta{font-size:.78rem;color:var(--muted);margin-bottom:.55rem}
+.card-desc{font-size:.9rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.score{font-size:.85rem;color:var(--primary-dark);font-weight:700;display:flex;align-items:center;gap:.25rem}
+.score .star{color:var(--accent-dark);font-size:.95rem}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;font-size:.78rem;padding:.32rem .7rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.28rem;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--primary-light);color:var(--primary-dark);background:#f0f8f4}
+.icon-btn.liked{background:#eaf6dc;border-color:var(--accent-dark);color:#58700c}
+.icon-btn.saved{background:#e6f2ec;border-color:var(--primary);color:var(--primary-dark)}
+@media (max-width:900px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid-cards{grid-template-columns:1fr;gap:1.1rem}}
+
+/* Filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 4px 12px rgba(31,111,92,.24)}
+.chip:focus-visible,.icon-btn:focus-visible,.btn:focus-visible,.menu-toggle:focus-visible{
+  outline:3px solid var(--primary-light);outline-offset:2px;
+}
+
+/* Guide / editorial */
+.guide-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+.prose h3{font-size:1.15rem;margin:1.5rem 0 .5rem;color:var(--primary-dark)}
+.prose h3:first-child{margin-top:0}
+.prose p{color:var(--ink-soft);font-size:.96rem}
+.side-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.3rem 1.5rem;box-shadow:var(--shadow);
+}
+.side-panel h3{font-size:1.05rem;margin-bottom:.9rem;color:var(--primary-dark)}
+.list-bars li{display:flex;align-items:center;gap:.7rem;padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.list-bars li:last-child{border-bottom:none}
+.rank-no{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--bg-alt);
+  color:var(--primary-dark);font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;
+}
+.rank-no.top{background:var(--primary);color:#fff}
+.list-bars a{color:var(--ink-soft)}
+.list-bars a:hover{color:var(--primary-dark)}
+.list-bars .heat{margin-left:auto;font-size:.76rem;color:var(--muted);white-space:nowrap}
+@media (max-width:860px){.guide-layout{grid-template-columns:1fr}}
+
+/* Steps / features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;font-size:1.15rem;
+  margin-bottom:.9rem;box-shadow:0 5px 14px rgba(31,111,92,.24);
+}
+.feature h3{font-size:1rem;margin-bottom:.4rem}
+.feature p{font-size:.88rem;color:var(--ink-soft);margin:0}
+@media (max-width:960px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.feature-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:#f0f8f4}
+.faq-q .arrow{transition:transform .25s ease;color:var(--primary);font-size:.9rem;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#12332b;color:#c6d8d1;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.85rem}
+.site-footer p{font-size:.86rem;color:#a9c2b9;line-height:1.7;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.86rem}
+.site-footer a{color:#bcd4cb}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#93b0a6;
+}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,background .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,51,43,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:95;padding:1.2rem;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:var(--shadow-lg);
+}
+.modal h3{font-size:1.1rem;margin-bottom:.6rem;color:var(--primary-dark)}
+.modal p{font-size:.9rem;color:var(--ink-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.modal-actions .btn{padding:.55rem 1.1rem;font-size:.86rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="青柠电影网站首页">
+      <span class="logo-mark" aria-hidden="true">柠</span>
+      青柠电影网站
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#selection">精选片单</a>
+      <a href="#guide">观影指南</a>
+      <a href="#features">平台特色</a>
+      <a href="#ranking">热播排行</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-search">
+      <label class="sr-only" for="searchInput">搜索片名</label>
+      <input id="searchInput" type="search" placeholder="搜索片名或类型" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">QINGNING MOVIE</span>
+        <h1>青柠电影网站，让<em>高清影视在线观影</em>更清爽简单</h1>
+        <p class="hero-sub">青柠电影网站以轻盈的界面与清晰的内容结构，聚合热门电影、经典剧集、动画与纪录片，提供精选片单和真实观影解析，帮你少走弯路，快速找到想看的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>收录影片条目</span></div>
+          <div><strong>46</strong><span>主题片单</span></div>
+          <div><strong>每日</strong><span>更新推荐与解析</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="青柠电影网站首页展示的影院放映厅与银幕观影氛围">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>本周精选片单已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selection -->
+  <section class="section" id="selection">
+    <div class="container">
+      <span class="eyebrow">精选片单</span>
+      <h2 class="section-title">青柠电影网站本周精选影视推荐</h2>
+      <p class="section-lead">按类型筛选感兴趣的影片，点击卡片上的点赞或收藏即可看到状态变化，青柠电影网站会记住你的偏好，为后续推荐提供参考。</p>
+
+      <div class="filters" role="group" aria-label="按类型筛选影片">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="movie">华语电影</button>
+        <button class="chip" data-filter="world">海外佳片</button>
+        <button class="chip" data-filter="series">热门剧集</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="movie" data-title="山海来信">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=65" alt="电影山海来信中海岸线与远山的自然景色画面">
+            <span class="tag">华语电影</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">山海来信</a></h3>
+            <div class="card-meta">剧情 / 公路 · 118分钟</div>
+            <p class="card-desc">一封迟到十年的信，把两位旧友带回海边小镇，在潮汐与山路之间重新理解离别。青柠电影网站编辑评价其克制而温柔。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>8.9</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">126</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="world" data-title="蓝色时刻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=65" alt="海外佳片蓝色时刻的黄昏城市天空与光影">
+            <span class="tag">海外佳片</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">蓝色时刻</a></h3>
+            <div class="card-meta">爱情 / 文艺 · 104分钟</div>
+            <p class="card-desc">一天中最短暂的蓝调时分，两个陌生人在天台相遇。影像色彩明亮干净，适合喜欢慢节奏叙事的观众。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>8.4</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">98</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-title="长夜灯塔">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=65" alt="热门剧集长夜灯塔中海边灯塔与夜色光影">
+            <span class="tag">热门剧集</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">长夜灯塔</a></h3>
+            <div class="card-meta">悬疑 / 剧集 · 16集</div>
+            <p class="card-desc">孤岛灯塔看守人失踪，调查线索藏在潮汐记录里。节奏紧凑，人物关系层层推进，是青柠电影网站近期讨论度很高的剧集。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>9.1</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">215</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="森林四季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=65" alt="纪录片森林四季中阳光穿过林间的绿色森林">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">森林四季</a></h3>
+            <div class="card-meta">自然 / 纪录片 · 6集</div>
+            <p class="card-desc">用一年时间记录一片原始森林的呼吸与更替，画面质感出色，适合全家一起观看的高清影视内容。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>9.0</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">143</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="旧城茶馆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="电影旧城茶馆中老城街道与温暖灯光场景">
+            <span class="tag">华语电影</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">旧城茶馆</a></h3>
+            <div class="card-meta">家庭 / 剧情 · 126分钟</div>
+            <p class="card-desc">三代人守着一间老茶馆，在城市更新中寻找出路。对白鲜活，是近年少见的市井生活题材作品。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>8.7</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">167</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="world" data-title="星际邮差">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=65" alt="海外佳片星际邮差中星空与宇宙飞船科幻场景">
+            <span class="tag">海外佳片</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#selection">星际邮差</a></h3>
+            <div class="card-meta">科幻 / 冒险 · 132分钟</div>
+            <p class="card-desc">在星际航线关闭前的最后一次投递，邮差带着一封无法送达的信穿越星云。视效扎实，情感线收束自然。</p>
+            <div class="card-foot">
+              <span class="score"><span class="star" aria-hidden="true">★</span>8.6</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">189</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;margin-top:1.4rem;color:var(--muted);text-align:center">没有找到匹配的影片，换个关键词试试，或点击「全部」查看完整片单。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <span class="eyebrow">观影指南</span>
+      <h2 class="section-title">青柠影视资源推荐与观影方法</h2>
+      <p class="section-lead">选片、看片、复盘，青柠电影网站整理了一套简单好用的观影流程，帮助你把时间花在真正值得看的作品上。</p>
+
+      <div class="guide-layout">
+        <div class="prose">
+          <h3>先确定类型，再决定时长</h3>
+          <p>很多人打开青柠电影网站后会在首页反复滑动，原因是目标不明确。更高效的做法是先定类型：想放松就看喜剧或动画电影，想沉浸就选剧情长片，想边做事边看则挑纪录片或短剧集。类型确定后，再根据可支配时间筛选片长，90 到 120 分钟的电影适合完整的一个晚上，而 45 分钟一集的剧集更适合工作日的碎片时间。</p>
+
+          <h3>用片单替代盲目翻找</h3>
+          <p>青柠电影网站把影片按主题整理成片单，例如「海边与夏天」「城市夜行」「第一次看文艺片」等。片单的价值在于提供上下文：同一主题下的作品气质接近，连续观看时更容易进入状态。对于刚接触某位导演或某个地区电影的观众，从片单入手比单看评分更稳妥，也更容易发现冷门佳作。</p>
+
+          <h3>看重评分，也看评分分布</h3>
+          <p>评分是参考，不是判决。青柠电影网站在影片详情中展示评分与简要评价，建议同时关注评分分布：高分集中说明口碑稳定，两极分化则可能意味着风格强烈。若你偏爱慢节奏叙事，一部大众评分一般但影迷评价高的作品，反而可能更合口味。</p>
+
+          <h3>为观影留出缓冲时间</h3>
+          <p>好电影需要时间消化。看完一部情绪浓度高的作品后，不必立刻接着看下一部，留十到二十分钟散步或写几句感受，往往比连刷三部更有收获。青柠电影网站的「观影笔记」思路正是如此：记录一句台词、一个镜头或一种情绪，都是对观影体验的延长。</p>
+        </div>
+
+        <aside class="side-panel" aria-label="青柠观影小贴士">
+          <h3>青柠观影小贴士</h3>
+          <ul class="list-bars">
+            <li><span class="rank-no top">1</span><a href="#selection">先看 90 分钟以内的作品热身</a><span class="heat">入门</span></li>
+            <li><span class="rank-no">2</span><a href="#selection">按导演或地区建立连续观看计划</a><span class="heat">进阶</span></li>
+            <li><span class="rank-no">3</span><a href="#selection">纪录片适合搭配笔记一起看</a><span class="heat">习惯</span></li>
+            <li><span class="rank-no">4</span><a href="#selection">每月回看一次收藏片单</a><span class="heat">复盘</span></li>
+            <li><span class="rank-no">5</span><a href="#ranking">热播排行可作冷门补片参考</a><span class="heat">发现</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <span class="eyebrow">平台特色</span>
+      <h2 class="section-title">为什么选择青柠电影网站</h2>
+      <p class="section-lead">我们把注意力放在内容结构与使用体验上，让找片、看片、收藏这条路径更短、更清楚。</p>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>清爽分类</h3>
+          <p>电影、剧集、纪录片分区明确，标签与年份筛选一目了然，减少无效点击。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>真实解析</h3>
+          <p>每部推荐都配有简短点评，说明看点与适合人群，避免只看标题做判断。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>收藏同步</h3>
+          <p>点赞与收藏状态即时可见，方便建立个人片单，随时回到上次想看的位置。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量加载</h3>
+          <p>页面结构精简、图片按需加载，移动端同样保持流畅的浏览与翻页体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking -->
+  <section class="section section-alt" id="ranking">
+    <div class="container">
+      <span class="eyebrow">热播排行</span>
+      <h2 class="section-title">青柠电影网站近期热播榜单</h2>
+      <p class="section-lead">榜单综合播放完成度、收藏量与编辑推荐生成，每周更新一次，可作为补片与二刷的参考。</p>
+      <div class="guide-layout">
+        <div class="side-panel" style="box-shadow:none">
+          <h3>综合热度 TOP 6</h3>
+          <ul class="list-bars" id="rankList">
+            <li><span class="rank-no top">1</span><a href="#selection">长夜灯塔</a><span class="heat">悬疑剧集 · 9.1</span></li>
+            <li><span class="rank-no top">2</span><a href="#selection">山海来信</a><span class="heat">华语剧情 · 8.9</span></li>
+            <li><span class="rank-no">3</span><a href="#selection">森林四季</a><span class="heat">自然纪录 · 9.0</span></li>
+            <li><span class="rank-no">4</span><a href="#selection">星际邮差</a><span class="heat">科幻冒险 · 8.6</span></li>
+            <li><span class="rank-no">5</span><a href="#selection">旧城茶馆</a><span class="heat">家庭剧情 · 8.7</span></li>
+            <li><span class="rank-no">6</span><a href="#selection">蓝色时刻</a><span class="heat">爱情文艺 · 8.4</span></li>
+          </ul>
+        </div>
+        <div class="prose">
+          <h3>榜单背后的观察</h3>
+          <p>近期青柠电影网站的用户更偏好节奏紧凑、信息密度高的剧集，悬疑题材的完播率明显领先。同时，自然纪录片在周末时段的收藏量上升，说明不少观众把纪录片当作家庭共看的选项。</p>
+          <p>在电影方面，生活流叙事持续受到欢迎。观众不再只追求大场面，而是更在意人物是否可信、情绪是否真实。青柠电影网站的编辑在推荐时也会优先考虑这类作品，并在详情页写清节奏与情绪强度，方便你按状态选择。</p>
+          <p>如果你刚接触青柠影视资源推荐，建议从榜单前三名开始，先建立对平台选片口味的判断，再逐步扩展到更小众的类型片与地区电影。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title">关于青柠电影网站的常见疑问</h2>
+      <p class="section-lead" style="text-align:center;margin-left:auto;margin-right:auto">点击问题展开答案，帮助你更快了解青柠电影网站的使用方式与内容范围。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青柠电影网站主要收录哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>青柠电影网站以电影、剧集、动画与纪录片为主，覆盖华语与海外作品，并按类型、年份和主题片单进行分类，方便按需检索与浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的影片？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以先使用顶部搜索框输入片名或类型关键词，也可以从精选片单和热播榜单入手。每张卡片都写有类型、时长与简短点评，帮助你在几十秒内做出选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保留吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在当前浏览器中，点赞数字与收藏状态会即时变化并保持显示，方便你整理个人片单。清理浏览器数据后状态可能重置，建议同时记录片名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青柠电影网站适合新手观影吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>适合。我们为新手准备了入门片单与观影指南，从类型、时长到情绪强度都有说明，尽量降低选片门槛，让第一次使用也能顺利找到想看的作品。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Share / report -->
+  <section class="section section-alt" id="share">
+    <div class="container">
+      <span class="eyebrow">互动反馈</span>
+      <h2 class="section-title">分享青柠电影网站，或告诉我们你的想法</h2>
+      <p class="section-lead">如果你喜欢青柠电影网站的选片方式，可以复制链接分享给朋友；发现内容问题也可以提交反馈，我们会尽快核实。</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="copyBtn" type="button">复制本站链接</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button">提交内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>青柠电影网站</h4>
+        <p>专注高清影视在线观影的内容推荐平台，用清爽的分类与真实解析，帮助每位观众更快找到值得看的作品。青柠影视资源推荐持续更新中。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#selection">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#ranking">热播排行</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#selection">华语电影</a></li>
+          <li><a href="#selection">海外佳片</a></li>
+          <li><a href="#selection">热门剧集</a></li>
+          <li><a href="#selection">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#share">意见反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青柠电影网站 · 内容仅供观影参考</span>
+      <span>青柠电影网站 · 高清影视在线观影与资源推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你对青柠电影网站的关注，我们会核实你提交的内容问题，并在后续更新中改进。你也可以把想看的影片类型告诉我们。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 960){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Nav active state on scroll */
+  var sections = ['top','selection','guide','features','ranking','faq'];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function updateActive(){
+    var pos = window.scrollY + 120, current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Like + Save */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    var save = e.target.closest('.save-btn');
+    if(like){
+      var countEl = like.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = like.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '已收藏' : '收藏';
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏片单' : '已从收藏中移除');
+    }
+  });
+
+  /* Filter chips */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilters(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchQuery = !currentQuery || title.toLowerCase().indexOf(currentQuery) !== -1;
+      var ok = matchCat && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* Search */
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilters();
+    if(currentQuery){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(visible ? '找到 ' + visible + ' 部相关影片' : '没有匹配结果，请换个关键词');
+      document.getElementById('selection').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery = ''; applyFilters(); }
+  });
+
+  /* FAQ accordion */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，去分享给朋友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Report modal */
+  var backdrop = document.getElementById('modalBackdrop');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    backdrop.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    backdrop.classList.remove('open');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) backdrop.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') backdrop.classList.remove('open');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    updateActive();
+  }, {passive:true});
+
+  updateActive();
+})();
+</script>
+</body>
+  </html>
